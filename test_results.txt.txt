@@ -1,0 +1,64 @@
+========== Chatbot Test Results ==========
+
+Query:
+What is the total revenue?
+
+Input Company:
+Microsoft
+
+Output:
+Microsoft's Total Revenue (2025) = [Displays value from CSV]
+
+-----------------------------------------
+
+Query:
+What is the net income?
+
+Company:
+Apple
+
+Output:
+Apple's Net Income (2025) = [Displays value]
+
+-----------------------------------------
+
+Query:
+What is the total assets?
+
+Company:
+Tesla
+
+Output:
+Tesla's Total Assets (2025) = [Displays value]
+
+-----------------------------------------
+
+Query:
+What is the cash flow?
+
+Company:
+Microsoft
+
+Output:
+Displays Operating Cash Flow.
+
+-----------------------------------------
+
+Query:
+What is the revenue growth?
+
+Company:
+Apple
+
+Output:
+Displays latest year-over-year revenue growth percentage.
+
+-----------------------------------------
+
+Query:
+Hello
+
+Output:
+Sorry, I can only answer predefined financial questions.
+
+=========================================
